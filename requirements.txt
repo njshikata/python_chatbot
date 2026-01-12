@@ -1,0 +1,9 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+httpx==0.25.1
+python-dotenv==1.0.0
+redis==5.0.1
+psutil==5.9.6
+aiohttp==3.9.1
+pydantic==1.10.14  # ← ĐỔI TỪ 2.5.0 THÀNH 1.10.14
+# XÓA DÒNG pydantic-settings==2.1.0 ← KHÔNG CẦN NỮA
